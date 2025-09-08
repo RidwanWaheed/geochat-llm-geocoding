@@ -46,7 +46,7 @@ logs/*.log
 
 # Model cache
 .cache/
-models/
+# Note: src/database/models/ contains our source code, not cached models
 
 # pytest
 .pytest_cache/
